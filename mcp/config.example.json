@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ai-tutor": {
+      "command": "node",
+      "args": ["/absolute/path/to/ai-tutor/mcp/server.mjs"],
+      "env": {
+        "AI_TUTOR_API": "http://127.0.0.1:8865"
+      }
+    }
+  }
+}

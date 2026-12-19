@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "ai-tutor": {
+      "command": "node",
+      "args": [
+        "./mcp/server.mjs"
+      ]
+    }
+  }
+}

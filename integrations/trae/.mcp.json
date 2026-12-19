@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "trae-ai-tutor": {
+      "command": "node",
+      "args": [
+        "./server/main.mjs"
+      ]
+    }
+  }
+}

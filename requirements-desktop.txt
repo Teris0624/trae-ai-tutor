@@ -1,0 +1,8 @@
+# 桌面轻量版依赖（不安装 chromadb，向量检索自动降级为 SQLite + NumPy 版本）
+fastapi>=0.110
+uvicorn[standard]>=0.29
+openai>=1.40
+numpy>=1.26
+python-multipart>=0.0.9
+pymupdf>=1.24
+python-docx>=1.1

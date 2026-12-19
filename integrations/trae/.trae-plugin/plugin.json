@@ -1,0 +1,44 @@
+{
+  "name": "trae-ai-tutor",
+  "version": "1.1.0",
+  "description": "基于本地资料库的 AI 学习助手：资料答疑、自动出题、问题树拆解、对话总结、学习日志、项目探索、联网搜索与深度搜索。",
+  "author": {
+    "name": "Trae AI Tutor"
+  },
+  "keywords": [
+    "learning",
+    "tutor",
+    "quiz",
+    "knowledge-base",
+    "study-log",
+    "web-search",
+    "deep-search",
+    "mcp"
+  ],
+  "i18n": {
+    "display_name": {
+      "en": "Trae AI Tutor",
+      "zh-cn": "Trae 学习助手"
+    },
+    "description": {
+      "en": "AI study assistant backed by local documents and live web search: cited Q&A, quizzes, question trees, conversation summaries, study logs, project exploration and deep search.",
+      "zh-cn": "基于本地资料库的 AI 学习助手：资料答疑、自动出题、问题树拆解、对话总结、学习日志、项目探索、联网搜索与深度搜索。"
+    }
+  },
+  "interface": {
+    "displayName": "Trae 学习助手",
+    "shortDescription": "答疑、出题、总结、学习日志、项目探索与深度搜索",
+    "longDescription": "连接本地 Trae 学习助手服务：带引用的资料答疑、自动出题判分、问题树拆解、对话知识点总结并入库、学习日志与遗忘曲线复习提醒、上传项目压缩包让 AI 陪你探索代码，以及免 Key 的联网搜索与多轮补搜的深度搜索。需要先启动桌面版或免安装 exe（本机 127.0.0.1:8865，被占用时自动顺延到 8884）。",
+    "developerName": "Trae AI Tutor",
+    "category": "Education",
+    "capabilities": [
+      "Read",
+      "Interactive"
+    ],
+    "brandColor": "#22C55E",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png"
+  },
+  "skills": "./skills/",
+  "mcp": "./.mcp.json"
+}
